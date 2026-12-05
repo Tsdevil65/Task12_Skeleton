@@ -1,0 +1,60 @@
+/* Basic styling for the login system (bonus) */
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: grid;
+    place-items: center;
+    font-family: Georgia, "Times New Roman", serif;
+    background: #1f3a34;
+    color: #1d1d1b;
+}
+
+.card {
+    width: min(92vw, 380px);
+    padding: 2rem;
+    background: #fbfaf7;
+    border-radius: 6px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.25);
+}
+
+h1 { margin: 0 0 1.25rem; font-size: 1.6rem; }
+
+label { display: block; margin: 1rem 0 0.35rem; font-size: 0.95rem; }
+
+input {
+    width: 100%;
+    padding: 0.65rem 0.75rem;
+    border: 1px solid #8a8f8c;
+    border-radius: 4px;
+    font-size: 1rem;
+}
+
+input:focus, button:focus-visible, .button:focus-visible {
+    outline: 3px solid #e0a526;
+    outline-offset: 1px;
+}
+
+button, .button {
+    display: inline-block;
+    margin-top: 1.5rem;
+    padding: 0.7rem 1.2rem;
+    border: 0;
+    border-radius: 4px;
+    background: #1f3a34;
+    color: #fff;
+    font-size: 1rem;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+button { width: 100%; }
+
+.error {
+    margin: 0 0 0.5rem;
+    padding: 0.6rem 0.75rem;
+    background: #fbe4e1;
+    border-left: 4px solid #b3261e;
+    color: #7a1912;
+}
